@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "X Quick Visible About",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Xのユーザーページで「このアカウントについて」の詳細（所在国・接続元・利用開始年月・ユーザー名変更履歴)をプロフィール直下に常時表示します。",
   "icons": {
     "16": "icons/icon16.png",
